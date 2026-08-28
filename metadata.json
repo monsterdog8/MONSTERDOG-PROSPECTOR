@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Studio",
+  "description": "An application that generates videos using Veo 3.1 Lite. Generate text-to-video or image-to-video by describing your desired scene or uploading a starting image.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
